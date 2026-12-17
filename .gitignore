@@ -1,0 +1,34 @@
+# Dependencies and build output
+node_modules/
+dist/
+app/src-tauri/target/
+app/src-tauri/gen/
+
+# Never commit real recruitment data or databases
+RecruitmentData/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Documents that may contain personal information
+*.docx
+*.xlsx
+*.pdf
+!docs/**/*.pdf
+
+# Secrets and local settings
+.env
+.env.*
+*.pem
+*.key
+.claude/settings.local.json
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
